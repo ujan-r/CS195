@@ -1,0 +1,48 @@
+body {
+	height: 90vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#game {
+	width: fit-content;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	gap: 0.5rem;
+}
+
+.card {
+	height: 6.5rem;
+	width: 12rem;
+	font-size: 1.5rem;
+	font-weight: bold;
+	background-color: #eed;
+	border: 1px solid #ddd;
+	border-radius: 0.3rem;
+}
+
+.card.selected {
+	color: #eed;
+	background-color: #665;
+}
+
+.card[data-group] {
+	border: none;
+}
+
+.card[data-group="0"] {
+	background-color: #fe6;
+}
+
+.card[data-group="1"] {
+	background-color: #9c5;
+}
+
+.card[data-group="2"] {
+	background-color: #ace;
+}
+
+.card[data-group="3"] {
+	background-color: #b7c;
+}
